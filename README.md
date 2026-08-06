@@ -31,13 +31,15 @@
 ---
 
 ## مشاريع مميزة
-> (استبدل الأمثلة بالروابط الحقيقية أو دلّني على أسماء المستودعات لأدرجها مباشرة)
+(قمت باختيار المستودعات العامة الموجودة في حسابك — أخبرني إن أردت تغيير الترتيب أو استبدال أيٍ منها)
 
-- [مشروع العرض المباشر - LiveDemo](https://github.com/khlifah/project-live) — واجهة ويب لعرض بيانات زمانية، Node + React
-- [API للخدمات الداخلية](https://github.com/khlifah/project-api) — REST API مبني على Node.js وPostgreSQL
-- [أداة صغيرة/أتمتة](https://github.com/khlifah/project-tool) — سكربتات وأدوات مساعدة
+- [Khadmaty](https://github.com/khlifah/Khadmaty) — مشروع بلغة TypeScript (راجع README داخل المستودع لمزيد من التفاصيل)
+- [modern-pharma](https://github.com/khlifah/modern-pharma) — مشروع PHP متعلّق بإدارة الصيدليات أو واجهة تجارية
+- [modern_pharma](https://github.com/khlifah/modern_pharma) — نسخة أو مشروع ثانٍ متعلق بنفس المجال (راجع المستودع)
+- [Morden-system](https://github.com/khlifah/Morden-system) — نظام برمجي (تفاصيل داخل المستودع)
+- [shisha-store](https://github.com/khlifah/shisha-store) — واجهة/ستايل لمتجر (CSS/Frontend)
 
-نصيحة: قم بـ Pin لأفضل 4–6 مستودعات من صفحة البروفايل لعرضها أعلى هذا الملف.
+نصيحة: قم بـ Pin لأفضل 4–6 مستودعات من صفحة البروفايل لعرضها أعلى هذا الـ README.
 
 ---
 
